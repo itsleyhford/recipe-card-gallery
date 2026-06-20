@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kusina Pinoy - Filipino Recipes</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/searchbox.css">
+    <link rel="stylesheet" href="css/recipe-card.css">
+</head>
+<body>
+    <!-- ====== NAVIGATION ====== -->
+    <nav>
+        <div class="search-container">
+            <!-- ✅ ADDED ID FOR SEARCH -->
+            <input type="text" id="searchInput" class="search-input" placeholder="Search Filipino dishes...">
+            <button class="search-btn" id="searchBtn">🔍</button>
+        </div>
+        <div class="title">
+            <h2>🍽️ Kusina Pinoy</h2>
+        </div>
+    </nav>
+
+    <!-- ====== HERO SECTION ====== -->
+    <section class="hero">
+        <h1>Discover Authentic Filipino Flavors 🇵🇭</h1>
+        <p>From adobo to halo-halo - explore the taste of the Philippines</p>
+    </section>
+
+    <!-- ====== RECIPE GALLERY ====== -->
+    <section class="recipe-gallery">
+        <h2>Popular Dishes</h2>
+        
+        <!-- ✅ SEARCH RESULTS CONTAINER -->
+        <div id="searchResults" style="display: none;"></div>
+        
+        <div class="recipe-grid" id="recipeGrid">
+            <!-- 1️⃣ Chicken Adobo -->
+            <a href="recipes/adobo.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/tomoyo-s-VhuC3z2o8vQ-unsplash.jpg" alt="Chicken Adobo">
+                    <span class="category">Main Course</span>
+                </div>
+                <div class="card-content">
+                    <h3>Chicken Adobo</h3>
+                    <p>A savory stew of chicken braised in soy sauce and vinegar</p>
+                    <div class="card-meta">
+                        <span>⏱️ 45 mins</span>
+                        <span>⭐ 4.8</span>
+                        <span>🇵🇭 Classic</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 2️⃣ Sinigang -->
+            <a href="recipes/sinigang.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/Sinigang na Liempo.jpg" alt="Sinigang">
+                    <span class="category">Soup</span>
+                </div>
+                <div class="card-content">
+                    <h3>Sinigang</h3>
+                    <p>A sour tamarind soup with pork and fresh vegetables</p>
+                    <div class="card-meta">
+                        <span>⏱️ 1 hour</span>
+                        <span>⭐ 4.7</span>
+                        <span>🇵🇭 Comfort Food</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 3️⃣ Lechon Kawali -->
+            <a href="recipes/lechon.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/Filipino Cooking Group _ Hi Everyone, is it possible to get this kind of super crispy all around type of lechon kawali pieces by using the air fryer _ Facebook.jpg" alt="Lechon Kawali">
+                    <span class="category">Main Course</span>
+                </div>
+                <div class="card-content">
+                    <h3>Lechon Kawali</h3>
+                    <p>Crispy deep-fried pork belly with golden crackling skin</p>
+                    <div class="card-meta">
+                        <span>⏱️ 1.5 hours</span>
+                        <span>⭐ 4.9</span>
+                        <span>🇵🇭 Fiesta</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 4️⃣ Kare-Kare -->
+            <a href="recipes/karekare.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/download (2).jpg" alt="Kare-Kare">
+                    <span class="category">Main Course</span>
+                </div>
+                <div class="card-content">
+                    <h3>Kare-Kare</h3>
+                    <p>A rich peanut sauce oxtail stew with vegetables</p>
+                    <div class="card-meta">
+                        <span>⏱️ 2 hours</span>
+                        <span>⭐ 4.6</span>
+                        <span>🇵🇭 Special Occasion</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 5️⃣ Halo-Halo -->
+            <a href="recipes/halohalo.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/The Best Filipino Dessert - Halo Halo.jpg" alt="Halo-Halo">
+                    <span class="category">Dessert</span>
+                </div>
+                <div class="card-content">
+                    <h3>Halo-Halo</h3>
+                    <p>A refreshing dessert with shaved ice, fruits, and ube ice cream</p>
+                    <div class="card-meta">
+                        <span>⏱️ 20 mins</span>
+                        <span>⭐ 4.6</span>
+                        <span>🇵🇭 Sweet Treat</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 6️⃣ Lumpia Shanghai -->
+            <a href="recipes/lumpia.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/Lumpiang Shanghai.jpg" alt="Lumpia Shanghai">
+                    <span class="category">Appetizer</span>
+                </div>
+                <div class="card-content">
+                    <h3>Lumpia Shanghai</h3>
+                    <p>Crispy spring rolls filled with ground pork and vegetables</p>
+                    <div class="card-meta">
+                        <span>⏱️ 1 hour</span>
+                        <span>⭐ 4.7</span>
+                        <span>🇵🇭 Party Food</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 7️⃣ Pancit Canton -->
+            <a href="recipes/pancit.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/Chicken Pancit Habhab.jpg" alt="Pancit Canton">
+                    <span class="category">Noodles</span>
+                </div>
+                <div class="card-content">
+                    <h3>Pancit</h3>
+                    <p>Stir-fried egg noodles with chicken, shrimp, and vegetables</p>
+                    <div class="card-meta">
+                        <span>⏱️ 30 mins</span>
+                        <span>⭐ 4.5</span>
+                        <span>🇵🇭 Quick Meal</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 8️⃣ Bicol Express -->
+            <a href="recipes/bicol.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/258394097365941326.jpg" alt="Bicol Express">
+                    <span class="category">Main Course</span>
+                </div>
+                <div class="card-content">
+                    <h3>Bicol Express</h3>
+                    <p>Spicy pork stew cooked in coconut milk with chili peppers</p>
+                    <div class="card-meta">
+                        <span>⏱️ 50 mins</span>
+                        <span>⭐ 4.8</span>
+                        <span>🇵🇭 Spicy</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- 9️⃣ Humba -->
+            <a href="recipes/humba.html" class="recipe-card">
+                <div class="card-image">
+                    <img src="images/37365871903181215.jpg" alt="Humba">
+                    <span class="category">Main Course</span>
+                </div>
+                <div class="card-content">
+                    <h3>Humba</h3>
+                    <p>Sweet and savory braised pork belly with pineapple and black beans</p>
+                    <div class="card-meta">
+                        <span>⏱️ 1.5 hours</span>
+                        <span>⭐ 4.7</span>
+                        <span>🇵🇭 Sweet & Savory</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ====== JAVASCRIPT ====== -->
+    <!-- ✅ LINK TO EXTERNAL JS FILE -->
+    <script src="js/search.js"></script>
+
+</body>
+</html>
